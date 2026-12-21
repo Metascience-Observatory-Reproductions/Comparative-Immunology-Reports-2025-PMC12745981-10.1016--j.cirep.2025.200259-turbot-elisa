@@ -1,0 +1,13 @@
+table,Source,sum_sq,df,F,PR(>F)
+1b,Group,75.75,5.0,86.1158,0.0
+1b,Residual,9.5,54.0,nan,nan
+1e,Group,2.8457,5.0,58.5899,0.0
+1e,Residual,0.5246,54.0,nan,nan
+2b,Group,2.84545,5.0,58.61126,0.0
+2b,Residual,0.52432,54.0,nan,nan
+2e,Group,3.7933,4.0,64.6891,0.0
+2e,Residual,0.6597,45.0,nan,nan
+3b,Group,24.4,3.0,21.5294,0.0
+3b,Residual,13.6,36.0,nan,nan
+3e,Group,3.2159,3.0,55.3433,0.0
+3e,Residual,0.6973,36.0,nan,nan
